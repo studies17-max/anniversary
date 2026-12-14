@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8d0921">
+  <meta name="description" content="श्री चेतन भट्टराई एवं श्रीमती भगवती भट्टराईको रजत विवाह उत्सव — साथ, विश्वास र प्रेमका २५ वर्ष।">
+  <title>रजत विवाह उत्सव | २५ वर्ष</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="music-welcome" id="musicWelcome" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <div class="welcome-ornament">✦ ❖ ✦</div>
+      <p class="welcome-kicker">साथ, विश्वास र प्रेमका २५ वर्ष</p>
+      <h2 id="welcomeTitle">रजत विवाह उत्सवमा स्वागत छ</h2>
+      <p>यो विशेष क्षणलाई मधुर सङ्गीतसँगै मनाऔँ।</p>
+      <button class="welcome-button" id="startMusic">♫ सङ्गीतसहित प्रवेश गर्नुहोस्</button>
+      <button class="quiet-button" id="enterQuiet">सङ्गीत बिना प्रवेश गर्नुहोस्</button>
+    </div>
+  </div>
+  <audio id="anniversaryMusic" src="assets/anniversary-music.wav" preload="auto" loop></audio>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="रजत विवाह उत्सव गृहपृष्ठ">
+      <span class="brand-mark"><span>25</span><small>वर्ष</small></span>
+      <span class="brand-copy"><strong>रजत विवाह उत्सव</strong><small>साथ, विश्वास र प्रेमका २५ वर्ष</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="मेनु खोल्नुहोस्" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a class="active" href="#home">गृहपृष्ठ</a><a href="#journey">हाम्रो यात्रा</a><a href="#memories">स्मृतिहरू</a>
+      <a href="#event">कार्यक्रम विवरण</a><a href="#wishes">शुभकामना</a><a href="#future">हाम्रो भविष्य</a><a href="#contact">सम्पर्क</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo"><img src="assets/hero-couple.webp" alt="श्री चेतन भट्टराई र श्रीमती भगवती भट्टराई"></div>
+      <div class="hero-copy">
+        <div class="ganesh">॥ श्री गणेशाय नमः ॥</div>
+        <div class="ornament">✧ ───── ❖ ───── ✧</div>
+        <p class="eyebrow">हाम्रो प्रेम र साथको उत्सव</p>
+        <h1>रजत विवाह उत्सव</h1>
+        <div class="script-title">हार्दिक निमन्त्रणा</div>
+        <div class="ribbon">साथ, विश्वास र प्रेमका २५ वर्ष</div>
+        <p class="greeting">आदरणीय मित्रजन, हजुरहरू तथा शुभचिन्तकज्यूहरू,</p>
+        <p class="intro">वैवाहिक जीवनको सुखद २५ वर्ष पूरा भएको यस विशेष अवसरमा हामीले आयोजना गर्न लागेको <b>रजत विवाह उत्सव</b> समारोहमा यहाँको गरिमामय उपस्थितिका लागि हार्दिक निमन्त्रणा गर्दछौँ।</p>
+        <div class="countdown-wrap">
+          <p class="countdown-label">हाम्रो विशेष उत्सव सुरु हुन</p>
+          <div class="countdown" aria-label="कार्यक्रम सुरु हुन बाँकी समय">
+            <div><strong id="days">00</strong><span>दिन</span></div>
+            <div><strong id="hours">00</strong><span>घण्टा</span></div>
+            <div><strong id="minutes">00</strong><span>मिनेट</span></div>
+            <div><strong id="seconds">00</strong><span>सेकेन्ड</span></div>
+          </div>
+          <p class="countdown-note">भोलि दिउँसो १:०० बजे</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#journey">हाम्रो यात्रा हेर्नुहोस् <span>→</span></a>
+          <a class="btn btn-gold" href="#event">कार्यक्रममा सहभागी बन्नुहोस् <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-flower flower-left">✿</div><div class="hero-flower flower-right">✿</div>
+    </section>
+
+    <section class="story section" id="journey">
+      <div class="story-copy">
+        <p class="section-kicker">साथ र सम्झनाको कथा</p>
+        <h2>हाम्रो २५ वर्षको यात्रा</h2><div class="mini-ornament">───── ❖ ─────</div>
+        <p>विगत २५ वर्षको हाम्रो वैवाहिक जीवन प्रेम, विश्वास, समर्पण र साथको अनुपम उदाहरण बनेको छ। यो विशेष अवसरमा हामीलाई साथ दिने सबै परिवार, मित्रजन तथा शुभचिन्तकहरूप्रति हार्दिक आभार व्यक्त गर्दछौँ।</p>
+        <a class="text-link" href="#memories">थप पढ्नुहोस् <span>→</span></a>
+      </div>
+      <div class="story-photo"><img src="assets/couple-portrait.webp" alt="साथमा मुस्कुराउँदै चेतन र भगवती"></div>
+      <div class="values-card">
+        <h3>मुख्य उपलब्धिहरू</h3>
+        <ul>
+          <li><span>♥</span> २५ वर्षको प्रेम र साथ</li><li><span>♟</span> परिवार र समाजमा योगदान</li>
+          <li><span>★</span> सुखद दाम्पत्य जीवन</li><li><span>🏆</span> सधैँ साथ रहने प्रतिबद्धता</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="timeline-section" aria-labelledby="timeline-title">
+      <h2 id="timeline-title">हाम्रो २५ वर्षको यात्रा</h2><div class="mini-ornament">──── ❖ ────</div>
+      <div class="timeline">
+        <div class="milestone"><span class="milestone-icon">♡</span><b>२०५८/०८/२९</b><small>विवाहको शुभ दिन</small></div>
+        <div class="milestone"><span class="milestone-icon">⌂</span><b>सुखद गृहस्थ जीवन</b><small>माया र विश्वास</small></div>
+        <div class="milestone"><span class="milestone-icon">♟</span><b>परिवारको विस्तार</b><small>खुसीका अनगिन्ती पल</small></div>
+        <div class="milestone"><span class="milestone-icon">★</span><b>समाजमा योगदान</b><small>माया र सद्भाव</small></div>
+        <div class="milestone"><span class="milestone-icon">🏆</span><b>रजत विवाह उत्सव</b><small>२५ वर्ष पूरा</small></div>
+      </div>
+    </section>
+
+    <section class="cards-section section" id="memories">
+      <article class="gallery-card">
+        <h2 class="card-heading">स्मृतिहरू</h2>
+        <div class="gallery-grid">
+          <img src="assets/couple-portrait.webp" alt="दम्पतीको सम्झनायोग्य तस्बिर">
+          <img src="assets/hero-couple.webp" alt="दम्पतीको अर्को तस्बिर">
+          <img src="assets/couple-outdoor.webp" alt="बाहिर खिचिएको दम्पतीको तस्बिर">
+        </div>
+        <a class="text-link" href="#memories">सुन्दर पलहरू <span>→</span></a>
+      </article>
+      <article class="event-card" id="event">
+        <h2 class="card-heading">कार्यक्रम विवरण</h2>
+        <div class="event-content">
+          <div class="event-details">
+            <p><span>▦</span><b>मिति:</b> २०८३/०८/२९</p>
+            <p><span>◷</span><b>समय:</b> दिउँसो १:३० बजे</p>
+            <p><span>⌖</span><b>स्थान:</b> KSG Boutique Hotel, Chinapool, Birendranagar, Surkhet</p>
+          </div>
+          <a class="map-preview" href="https://maps.app.goo.gl/kkc1FqZmxbyaxQtq9" target="_blank" rel="noopener noreferrer" aria-label="Google Maps मा स्थान हेर्नुहोस्">
+            <div class="map-art"><span class="map-pin">●</span><span class="map-label">KSG Boutique Hotel</span><i>Google Maps मा खोल्नुहोस् ↗</i></div>
+          </a>
+        </div>
+        <a class="text-link map-link" href="https://maps.app.goo.gl/kkc1FqZmxbyaxQtq9" target="_blank" rel="noopener noreferrer">लोकेसन हेर्नुहोस् <span>→</span></a>
+      </article>
+      <article class="achievement-card">
+        <h2 class="card-heading">हाम्रो उपलब्धि</h2>
+        <div class="achievement-grid">
+          <div><span>♥</span><b>२५</b><small>वर्षको साथ</small></div><div><span>♟</span><b>परिवार</b><small>परिवारको खुसी</small></div>
+          <div><span>🤝</span><b>समाजमा</b><small>योगदान</small></div><div><span>★</span><b>सधैँ</b><small>अगाडि बढ्ने प्रेरणा</small></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="wishes-section section" id="wishes">
+      <div class="heart-art">♡</div>
+      <div class="wishes-copy"><h2>शुभकामना र शुभेच्छा</h2>
+        <p>“हाम्रो २५ वर्षको वैवाहिक जीवन प्रेम, विश्वास र साथको सुन्दर यात्रा हो। आगामी दिनहरू अझै सुखमय, समृद्ध र सफल रहून् भन्ने हार्दिक शुभकामना।”</p>
+        <small>— शुभचिन्तक परिवार</small>
+      </div>
+      <div class="future-card" id="future"><h2>हाम्रो भविष्य</h2><p>आगामी २५ वर्ष पनि यस्तै साथ, माया र विश्वासका साथ अगाडि बढ्ने हाम्रो सङ्कल्प छ।</p></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-brand"><span class="brand-mark"><span>25</span><small>वर्ष</small></span><div><b>रजत विवाह उत्सव</b><small>साथ, विश्वास र प्रेमका २५ वर्ष</small></div></div>
+    <div class="footer-nav"><a href="#home">गृहपृष्ठ</a><a href="#journey">हाम्रो यात्रा</a><a href="#memories">स्मृतिहरू</a><a href="#event">कार्यक्रम विवरण</a><a href="#wishes">शुभकामना</a></div>
+    <p class="copyright">© २०८३ रजत विवाह उत्सव। श्री चेतन भट्टराई एवं श्रीमती भगवती भट्टराई।</p>
+  </footer>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="सङ्गीत चलाउनुहोस्" title="सङ्गीत चलाउनुहोस्">
+    <span class="music-icon">♫</span><span class="music-text">सङ्गीत</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
